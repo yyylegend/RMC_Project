@@ -1,0 +1,93 @@
+{
+  "name": "Review",
+  "type": "object",
+  "properties": {
+    "company_id": {
+      "type": "string",
+      "description": "关联的公司ID"
+    },
+    "position": {
+      "type": "string",
+      "description": "职位"
+    },
+    "employment_status": {
+      "type": "string",
+      "enum": [
+        "current",
+        "former"
+      ],
+      "default": "current",
+      "description": "就职状态"
+    },
+    "work_duration": {
+      "type": "string",
+      "enum": [
+        "less_than_1_year",
+        "1-2_years",
+        "2-5_years",
+        "5+_years"
+      ],
+      "description": "工作时长"
+    },
+    "overall_rating": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "总体评分"
+    },
+    "salary_rating": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "薪资待遇评分"
+    },
+    "culture_rating": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "企业文化评分"
+    },
+    "work_life_balance_rating": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "工作生活平衡评分"
+    },
+    "growth_rating": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "成长机会评分"
+    },
+    "management_rating": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "管理层评分"
+    },
+    "title": {
+      "type": "string",
+      "description": "评价标题"
+    },
+    "pros": {
+      "type": "string",
+      "description": "优点"
+    },
+    "cons": {
+      "type": "string",
+      "description": "缺点"
+    },
+    "advice": {
+      "type": "string",
+      "description": "给管理层的建议"
+    },
+    "would_recommend": {
+      "type": "boolean",
+      "description": "是否推荐给朋友"
+    }
+  },
+  "required": [
+    "company_id",
+    "overall_rating"
+  ]
+}

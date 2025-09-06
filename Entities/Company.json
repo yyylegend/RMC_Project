@@ -1,0 +1,45 @@
+{
+  "name": "Company",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "公司名称"
+    },
+    "industry": {
+      "type": "string",
+      "description": "行业分类"
+    },
+    "location": {
+      "type": "string",
+      "description": "公司位置"
+    },
+    "website": {
+      "type": "string",
+      "description": "公司官网"
+    },
+    "description": {
+      "type": "string",
+      "description": "公司简介"
+    },
+    "logo_url": {
+      "type": "string",
+      "description": "公司Logo URL"
+    },
+    "employee_count": {
+      "type": "string",
+      "enum": [
+        "1-10",
+        "11-50",
+        "51-200",
+        "201-500",
+        "501-1000",
+        "1000+"
+      ],
+      "description": "员工数量规模"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}
